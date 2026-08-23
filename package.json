@@ -1,0 +1,14 @@
+{
+  "name": "ai-engineering-mastery",
+  "version": "1.0.0",
+  "description": "Hands-on AI Engineering & Agentic Workflows Course",
+  "type": "module",
+  "scripts": {
+    "lab1": "node labs/lab01-llm-basics/index.js",
+    "lab2": "node labs/lab02-vector-rag/index.js",
+    "lab3": "node labs/lab03-agentic-loop/index.js"
+  },
+  "keywords": ["ai", "agents", "llm", "rag", "vector-search"],
+  "author": "Raju Sharma",
+  "license": "MIT"
+}
